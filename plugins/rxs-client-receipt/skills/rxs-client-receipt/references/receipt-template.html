@@ -1,0 +1,67 @@
+<html>
+<body style="font-family: Arial, sans-serif; color: #1a1a1a; max-width: 650px;">
+
+<h1 style="font-size: 24pt; margin-bottom: 0;">rideXserve</h1>
+<p style="margin-top: 4px; font-size: 11pt; color: #444;">
+Your Personal Driver<br>
+Phone: 714-922-0143 &nbsp;|&nbsp; Email: info@ridexserve.org
+</p>
+
+<hr style="border: none; border-top: 1px solid #ccc; margin: 16px 0;">
+
+<p style="font-size: 11pt;">
+<strong>Receipt #:</strong> {{RECEIPT_NUMBER}}<br>
+<strong>Date Issued:</strong> {{DATE_ISSUED}}
+</p>
+
+<h2 style="font-size: 14pt; margin-bottom: 6px;">Passenger Details</h2>
+<p style="font-size: 11pt; line-height: 1.6; margin-top: 0;">
+Passenger Name: {{PASSENGER_NAME}}<br>
+Passenger Phone: {{PASSENGER_PHONE}}<br>
+Email: {{PASSENGER_EMAIL}}
+</p>
+
+<h2 style="font-size: 14pt; margin-bottom: 6px;">Ride Details</h2>
+<p style="font-size: 11pt; line-height: 1.6; margin-top: 0;">
+Date of Service: {{SERVICE_DATE}}<br>
+Pickup Location: {{PICKUP_LOCATION}}<br>
+Drop-off Location: {{DROPOFF_LOCATION}}<br>
+Start Time: {{START_TIME}} &nbsp;&nbsp;&nbsp; End Time: {{END_TIME}}
+</p>
+
+<h2 style="font-size: 14pt; margin-bottom: 6px;">Fare Breakdown</h2>
+<table style="width: 100%; border-collapse: collapse; font-size: 11pt;">
+<tr>
+<td style="padding: 6px 0; border-bottom: 1px solid #eee;">Base Fare</td>
+<td style="padding: 6px 0; border-bottom: 1px solid #eee; text-align: right;">${{BASE_FARE}}</td>
+</tr>
+<tr>
+<td style="padding: 6px 0; border-bottom: 1px solid #eee;">Additional Charges</td>
+<td style="padding: 6px 0; border-bottom: 1px solid #eee; text-align: right;">${{ADDITIONAL_CHARGES}}</td>
+</tr>
+<tr>
+<td style="padding: 6px 0; border-bottom: 1px solid #eee;">Tolls/Parking</td>
+<td style="padding: 6px 0; border-bottom: 1px solid #eee; text-align: right;">${{TOLLS_PARKING}}</td>
+</tr>
+<tr>
+<td style="padding: 6px 0; border-bottom: 1px solid #eee;">Tip</td>
+<td style="padding: 6px 0; border-bottom: 1px solid #eee; text-align: right;">${{TIP}}</td>
+</tr>
+<tr>
+<td style="padding: 8px 0; font-weight: bold;">Total Amount Paid</td>
+<td style="padding: 8px 0; font-weight: bold; text-align: right;">${{TOTAL}}</td>
+</tr>
+</table>
+
+<p style="font-size: 11pt; margin-top: 16px;">
+Payment Method: {{PAYMENT_METHOD}}
+</p>
+
+<hr style="border: none; border-top: 1px solid #ccc; margin: 20px 0;">
+
+<p style="font-size: 10.5pt; color: #444;">
+Thank you for choosing rideXserve. We appreciate your business.
+</p>
+
+</body>
+</html>

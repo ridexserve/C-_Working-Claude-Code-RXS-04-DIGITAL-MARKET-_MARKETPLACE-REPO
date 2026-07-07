@@ -1,0 +1,11 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+*.tmp
+*~
+
+# Never commit real customer data or generated receipts
+*.pdf
+*.docx

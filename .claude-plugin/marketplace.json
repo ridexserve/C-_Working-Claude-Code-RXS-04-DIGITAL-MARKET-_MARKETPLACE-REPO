@@ -1,0 +1,19 @@
+{
+  "name": "ridexserve-skills",
+  "owner": {
+    "name": "Ahmed (rideXserve)",
+    "email": "info@ridexserve.org"
+  },
+  "description": "Practical Claude skills by rideXserve. Real tools that turn a repeat business chore into one command. Starting with driver tools.",
+  "plugins": [
+    {
+      "name": "rxs-client-receipt",
+      "source": "./plugins/rxs-client-receipt",
+      "description": "Generate a clean, print-ready client receipt for a private ride, a Google Doc plus a matching PDF, log it in Notion with an auto-incrementing receipt number, and draft the client email. Built for private drivers whose passengers need a receipt to expense the ride.",
+      "author": { "name": "Ahmed (rideXserve)" },
+      "license": "LicenseRef-rideXserve-1.0",
+      "keywords": ["receipt", "invoice", "rideshare", "driver", "google-docs", "notion", "pdf"],
+      "category": "productivity"
+    }
+  ]
+}

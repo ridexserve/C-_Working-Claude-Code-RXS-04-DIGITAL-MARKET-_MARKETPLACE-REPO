@@ -1,0 +1,10 @@
+{
+  "name": "rxs-client-receipt",
+  "description": "Generate a clean, print-ready client receipt for a private ride, a Google Doc plus a matching PDF, log it in Notion with an auto-incrementing receipt number, and draft the client email.",
+  "version": "1.6.0",
+  "author": {
+    "name": "Ahmed (rideXserve)",
+    "email": "info@ridexserve.org"
+  },
+  "license": "LicenseRef-rideXserve-1.0"
+}

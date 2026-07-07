@@ -1,0 +1,18 @@
+{
+  "payload": "SW1|author=Ahmed (photo.aacreation@gmail.com)|skill=rxs-client-receipt|build=20260702-175032|lk=F0F0-819C-13EC|to=MASTER",
+  "fields": {
+    "author": "Ahmed (photo.aacreation@gmail.com)",
+    "skill": "rxs-client-receipt",
+    "build": "20260702-175032",
+    "lk": "F0F0-819C-13EC",
+    "to": "MASTER"
+  },
+  "files": {
+    "CHANGELOG.md": "03cf19f7ea6af54ec9a0cc1c82f534d971f8e659d20e5401ffdf1ea0d4e30a11",
+    "NOTICE.md": "cadadce74a9837f9fda2f2cb59ad2a1f4b24c44cdf2565c84599dc850e0774a6",
+    "README.md": "d3d484e05957784c14f584f5e992494a33388f5d8bc64f324c9dca90e8b5c69b",
+    "references\\generate_receipt_pdf.py": "b185b391c9586bbbf469d4f4734e1c0ddcbbc577d3d9da4e16279d16a5bb927a",
+    "references\\receipt-template.html": "4749347b2532db55de579bb7cc3560a2b61ccc77a76b31fb66191274981b841c",
+    "SKILL.md": "fb9bacf5e2e09f26ea6e85e53edf29755149e2819bcc219474a5504de64b4c8d"
+  }
+}
