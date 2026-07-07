@@ -6,6 +6,19 @@ Maintained by Ahmed at rideXserve. Questions or a license for another business, 
 
 ---
 
+## Install (30 seconds)
+
+Paste these two lines into Claude Code. That is the whole install, and it auto-updates from then on.
+
+```
+/plugin marketplace add ridexserve/skills-marketplace
+/plugin install rxs-client-receipt@ridexserve-skills
+```
+
+Prefer the terminal? Same two commands with `claude` in front (`claude plugin marketplace add ...`).
+
+---
+
 ## Available skills
 
 | Skill | What it does |
@@ -13,26 +26,6 @@ Maintained by Ahmed at rideXserve. Questions or a license for another business, 
 | **rxs-client-receipt** | Generate a clean, print-ready receipt for a private ride, a Google Doc plus a matching PDF, filed on Google Drive, logged in Notion with an auto-incrementing receipt number, and an optional client email draft. Built for private drivers whose passengers need a receipt to expense the ride. |
 
 More skills will be added here over time.
-
----
-
-## Install (Claude Code)
-
-Run these two lines inside Claude Code. That is the whole install.
-
-```
-/plugin marketplace add ridexserve/skills-marketplace
-/plugin install rxs-client-receipt@ridexserve-skills
-```
-
-That's it. From then on, when a new version ships, your next Claude Code session picks it up automatically. No re-download, no re-import.
-
-### Prefer the terminal?
-
-```
-claude plugin marketplace add ridexserve/skills-marketplace
-claude plugin install rxs-client-receipt@ridexserve-skills
-```
 
 ---
 
